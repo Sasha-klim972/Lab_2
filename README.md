@@ -22,3 +22,5 @@
 * **`TextProcessorTest.java`**: Модульні тести на базі JUnit 5 для перевірки логіки сортування та обробки порожніх значень.
 
 ## Відео
+https://github.com/user-attachments/assets/6688cf5f-b8a5-4b7a-8366-6aedc0b3f6f1
+
