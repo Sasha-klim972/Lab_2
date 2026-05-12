@@ -2,7 +2,6 @@ package lab2;
 
 public class MainLab2 {
     public static void main(String[] args) {
-        // Згідно з методичкою, змінні ініціалізуються у виконавчому методі
         String initialText = "Програмування на Java вимагає уважності, особливо при роботі з текстом та масивами.";
         char targetLetter = 'а';
 

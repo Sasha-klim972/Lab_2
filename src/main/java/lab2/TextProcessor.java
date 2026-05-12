@@ -14,7 +14,6 @@ public class TextProcessor {
         List<StringBuffer> words = new ArrayList<>();
         StringBuffer currentWord = new StringBuffer();
 
-        // Розбиваємо текст на слова по літерах (щоб не використовувати String.split)
         for (int i = 0; i < text.length(); i++) {
             char c = text.charAt(i);
 
@@ -31,7 +30,6 @@ public class TextProcessor {
             words.add(currentWord);
         }
 
-        // Сортуємо слова за кількістю цільової літери
         words.sort(new Comparator<StringBuffer>() {
             @Override
             public int compare(StringBuffer word1, StringBuffer word2) {
@@ -41,7 +39,6 @@ public class TextProcessor {
             }
         });
 
-        // Збираємо результат назад у StringBuffer
         StringBuffer resultBuffer = new StringBuffer();
         for (int i = 0; i < words.size(); i++) {
             resultBuffer.append(words.get(i));

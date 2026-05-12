@@ -8,14 +8,12 @@ public class TextProcessorTest {
     @Test
     public void testProcessTextNormalSorting() throws Exception {
         TextProcessor processor = new TextProcessor();
-        // У слові "раму" - 1 'м', "мила" - 1 'м', "мама" - 2 'м'.
         StringBuffer input = new StringBuffer("мама мила раму");
         char target = 'м';
 
         StringBuffer result = processor.processText(input, target);
         String resStr = result.toString();
 
-        // Слово "мама" має стояти останнім, оскільки в ньому найбільше літер 'м'
         assertTrue(resStr.endsWith("мама"));
     }
 
